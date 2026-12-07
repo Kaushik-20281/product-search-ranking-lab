@@ -81,6 +81,9 @@ Downloaded data, model files, and generated evaluation outputs are excluded from
 - The reported cross-validation results are for model exploration. A stronger portfolio study should add a second dataset or an untouched external test set before making broad claims.
 - Useful next experiments: tune the decision target, compare a pairwise ranking loss, inspect error cases by query type, and test whether descriptions help on held-out queries.
 
+Run on Windows:
+After you start the app, open http://localhost:8501 in your browser. This address works only on your computer while the app is running; it isn’t a public link you can share.
+
 ## Citation
 
 Aaron Zukoff, Anna Montoya, Justin Tenuto, and Wendy Kan, “Crowdflower Search Results Relevance” (Kaggle, 2015). Source details are listed in the [dataset card](https://huggingface.co/datasets/napsternxg/kaggle_crowdflower_ecommerce_search_relevance).
